@@ -16,7 +16,7 @@ Then pull the latest changes:
 git pull
 ```
 
-Next, we need to update the package version using [semantic versioning](https://semver.org/) (e.g. `npm version 0.4.1`).
+Next, we need to update the package version using [semantic versioning](https://semver.org/).
 
 Semantic versioning follows certain rules such as:
 
