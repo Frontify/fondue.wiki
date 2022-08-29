@@ -28,7 +28,7 @@ Semantic versioning follows certain rules such as:
 npm version <major|minor|patch>
 ```
 
-If you decide on a major version, please ensure the migration is described as easily as possible.
+> If you decide on a major version, please ensure the migration is described as easily as possible.
 
 Then push to GitHub along with the tags:
 
@@ -50,6 +50,8 @@ Now that we've tagged a new version, we can head to GitHub and navigate to the *
 ## Breaking changes
 - ...
 - ...
+### How to migrate component XY
+Nice description of what needs to be done to migrate from previous major to this version.
 
 ## New features
 - ...
