@@ -28,6 +28,8 @@ Semantic versioning follows certain rules such as:
 npm version <major|minor|patch>
 ```
 
+If you decide on a major version, please ensure the migration is described as easily as possible.
+
 Then push to GitHub along with the tags:
 
 ```bash
