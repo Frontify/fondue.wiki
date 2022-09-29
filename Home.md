@@ -1,1 +1,1 @@
-Welcome to the arcade wiki!
+Welcome to the Fondue wiki!
